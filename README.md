@@ -1,5 +1,6 @@
 # SQL-Mapper: SQL Query Visualization & Explanation System
 
+
 ## Overview
 
 SQL-Mapper is a full-stack tool that helps you understand complex SQL queries by:
