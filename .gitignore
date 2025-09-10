@@ -1,0 +1,4 @@
+node_modules
+venv
+app/.DS_Store
+backend/.DS_Store
